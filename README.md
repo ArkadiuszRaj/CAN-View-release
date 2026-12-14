@@ -15,8 +15,8 @@ family of programs (Start View starts them).
   sight are in the page, so a log of millions of frames scrolls like a short one.
 - **By ID**: every identifier once: count, share, period (mean, shortest, longest), last data
   with the bytes that changed; an identifier that fell silent is greyed.
-- **Descriptions of the bus**: a DBC (value tables, floats, extended multiplexing), HOTBOT's
-  `can_messages.toml` (NanoBuf TLV packets, fragments put together) or HAPLA's `regs.json`
+- **Descriptions of the bus**: a DBC (value tables, floats, extended multiplexing), a printer
+  firmware's `can_messages.toml` (TLV packets, fragments put together) or a board's `regs.json`
   (Modbus over CAN FD: frames put together, replies paired with their requests, registers by
   name) names the message of every frame and gives its signals in the Frame panel.
 - **Plot**: the signals ticked in the Signals panel over the time of the log, one chart for
@@ -70,4 +70,9 @@ node bin/can-view.js --demo       # a minute of a bus that does not exist
 Node.js 22.13 or newer. The manual, also in the program (**Help**, F1):
 docs/manual.md, in Polish docs/podrecznik.md. How it
 
-MIT licence. © 2026 Arkadiusz Raj (hijax_pl)
+## Licence
+
+Copyright © 2024–2026 Arkadiusz Raj. Freeware: free to use, also commercially, and to pass on
+unmodified; no warranty. The full text: [LICENSE](LICENSE); the components of other authors in
+a package and their licences (Node.js, fastify, smol-toml, React; in can-view-agent the C and
+C++ libraries it is linked with): its THIRD-PARTY-NOTICES.
