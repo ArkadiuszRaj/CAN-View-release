@@ -4,7 +4,7 @@ Shows the traffic of a CAN or CAN FD bus recorded in a file: the frames in the o
 the same frames by identifier with their periods, a filter and a search. One of the View
 family of programs (Start View starts them).
 
-!The CAN View window
+![The CAN View window](img/okno.png)
 
 - **Logs**: candump (`-l`, `-L`, and what it prints on the terminal), Vector ASC, PEAK TRC
   1.0–2.1, CSV with a header (SavvyCAN, python-can); the format is told from the contents.
@@ -54,6 +54,10 @@ offers its own updates (Help: the box at the bottom right).
 - Windows 10/11: `can-view-<version>-win64-setup.exe` (per user, no administrator) or the
   `-win64.zip`, unpacked anywhere.
 - macOS: `can-view-<version>-macos-arm64.tar.gz`, then `./install.sh` (or `--user`) in it.
+
+The manual as PDF:
+[CAN-View-manual.pdf](https://github.com/ArkadiuszRaj/CAN-View-release/releases/latest/download/CAN-View-manual.pdf),
+[CAN-View-podrecznik.pdf](https://github.com/ArkadiuszRaj/CAN-View-release/releases/latest/download/CAN-View-podrecznik.pdf).
 
 Windows and macOS read logs and watch a running bus through a sniffer on the network (a node's
 firmware, or `can-view-agent` on a Linux computer); this computer's own CAN adapters are read
