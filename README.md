@@ -53,7 +53,7 @@ offers its own updates (Help: the box at the bottom right).
   `can-view-agent_<version>_amd64.deb` is the agent alone, for a computer beside an adapter.
 - Windows 10/11: `can-view-<version>-win64-setup.exe` (per user, no administrator) or the
   `-win64.zip`, unpacked anywhere.
-- macOS: `can-view-<version>-macos-arm64.tar.gz`, then `./install.sh` (or `--user`) in it.
+- macOS: `can-view-<version>-macos-arm64.zip`, CAN View.app: drag it into Applications (not signed by Apple, so the first time System Settings › Privacy & Security › Open Anyway); for the Terminal `can-view-<version>-macos-arm64.tar.gz`, then `./install.sh` (or `--user`) in it.
 
 The manual as PDF:
 [CAN-View-manual.pdf](https://github.com/ArkadiuszRaj/CAN-View-release/releases/latest/download/CAN-View-manual.pdf),
